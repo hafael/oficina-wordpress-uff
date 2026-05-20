@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano de Aula | Oficina WordPress UFF</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Outfit', sans-serif; }
+        .timeline-card { @apply bg-white p-8 rounded-[2.5rem] border border-slate-100 shadow-sm relative overflow-hidden transition-all hover:shadow-xl; }
+        .day-badge { @apply absolute top-6 right-8 px-4 py-1 rounded-full text-[10px] font-black uppercase tracking-widest; }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 antialiased pt-16">
+
+    <!-- Global Fixed Navigation -->
+    <nav class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-md border-b border-slate-200 z-[100] px-4 md:px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-7 h-7 md:w-8 md:h-8 bg-blue-900 rounded-lg group-hover:bg-blue-600 transition-colors"></div>
+                <span class="font-bold text-slate-900 tracking-tight text-sm md:text-base">Oficina WordPress <span class="text-blue-600">UFF</span></span>
+            </a>
+            
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Dashboard</a>
+                <a href="plano_de_aula.html" class="text-sm font-bold text-blue-600">Plano de Aula</a>
+                <a href="apostila_do_aluno_dia_1.html" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Apostila</a>
+                <a href="guia_docker.html" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Docker</a>
+                <a href="guia_temas.html" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Temas</a>
+            </div>
+
+            <button id="mobile-menu-toggle" class="md:hidden p-2 text-slate-600 hover:bg-slate-100 rounded-lg transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white border-b border-slate-200 shadow-xl p-6 space-y-4 text-center">
+            <a href="index.html" class="block text-sm font-bold text-slate-600">Dashboard</a>
+            <a href="plano_de_aula.html" class="block text-sm font-bold text-blue-600">Plano de Aula</a>
+            <a href="apostila_do_aluno_dia_1.html" class="block text-sm font-bold text-slate-600">Apostila</a>
+            <a href="guia_docker.html" class="block text-sm font-bold text-slate-600">Docker</a>
+            <a href="guia_temas.html" class="block text-sm font-bold text-slate-600">Temas</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto py-12 md:py-20 px-6">
+        
+        <header class="text-center mb-16 md:mb-24">
+            <span class="bg-blue-100 text-blue-700 text-[10px] font-black uppercase tracking-[0.3em] px-4 py-2 rounded-full">Estratégia Pedagógica</span>
+            <h1 class="text-4xl md:text-6xl font-black text-slate-900 mt-8 mb-6 leading-tight tracking-tighter">Plano de Ensino Oficial</h1>
+            <p class="text-lg md:text-xl text-slate-500 max-w-2xl mx-auto leading-relaxed font-light">
+                Uma jornada dividida em fundamentos técnicos e especialização em acervos digitais.
+            </p>
+        </header>
+
+        <!-- Dia 1 -->
+        <div class="timeline-card mb-12 border-l-8 border-l-blue-600">
+            <span class="day-badge bg-blue-600 text-white shadow-lg shadow-blue-200">Dia 1 • Concluído</span>
+            <h2 class="text-2xl md:text-3xl font-black text-blue-900 mb-4">Infraestrutura e Design</h2>
+            <p class="text-slate-500 text-sm md:text-base leading-relaxed mb-8">Foco na autonomia técnica e na transposição dos conceitos de Biblioteconomia para o ambiente digital.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h4 class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-4">Módulos Técnicos</h4>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-center gap-2 font-medium"><div class="w-1.5 h-1.5 bg-blue-400 rounded-full"></div> Virtualização com Docker</li>
+                        <li class="flex items-center gap-2 font-medium"><div class="w-1.5 h-1.5 bg-blue-400 rounded-full"></div> Configurações de Governança</li>
+                        <li class="flex items-center gap-2 font-medium"><div class="w-1.5 h-1.5 bg-blue-400 rounded-full"></div> Arquitetura da Informação</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-100">
+                    <h4 class="text-[10px] font-black text-blue-900 uppercase tracking-widest mb-2">Entregável</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed font-medium">Um site de "Biblioteca Imaginária" totalmente funcional, navegável e com SEO configurado.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divisor Timeline -->
+        <div class="flex justify-center my-8">
+            <div class="w-px h-16 bg-slate-200 relative">
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 bg-slate-300 rounded-full"></div>
+            </div>
+        </div>
+
+        <!-- Dia 2 -->
+        <div class="timeline-card mb-12 border-l-8 border-l-slate-300 opacity-80">
+            <span class="day-badge bg-slate-200 text-slate-500">Dia 2 • Planejado</span>
+            <h2 class="text-2xl md:text-3xl font-black text-slate-900 mb-4">Repositórios e Ecossistema</h2>
+            <p class="text-slate-500 text-sm md:text-base leading-relaxed mb-8">Aprofundamento em ferramentas profissionais de gestão de acervos e publicação no mundo real.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h4 class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-4">Módulos Previstos</h4>
+                    <ul class="space-y-3 text-sm text-slate-600 italic">
+                        <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 bg-slate-300 rounded-full"></div> Imersão no Tainacan</li>
+                        <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 bg-slate-300 rounded-full"></div> Metadados e Coleções</li>
+                        <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 bg-slate-300 rounded-full"></div> Hospedagem e Custos</li>
+                    </ul>
+                </div>
+                <div class="bg-blue-50/50 p-6 rounded-3xl border border-blue-100/50">
+                    <h4 class="text-[10px] font-black text-blue-600 uppercase tracking-widest mb-2 italic">A ser desenvolvido</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed italic font-medium">Transformação do site em um repositório digital de alta complexidade ou portfólio acadêmico.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pro-tip bg-blue-900 text-white rounded-[3rem] p-12 mt-20 shadow-2xl relative overflow-hidden">
+            <div class="absolute bottom-0 right-0 w-48 h-48 bg-white/5 rounded-full -mr-16 -mb-16"></div>
+            <h3 class="text-2xl font-black mb-4 relative">Sinal Verde para o Dia 2?</h3>
+            <p class="text-blue-200 mb-8 relative leading-relaxed">Este plano demonstra o compromisso com a qualidade técnica e pedagógica. Após a aprovação institucional, iniciaremos a produção dos materiais interativos da segunda fase.</p>
+            <a href="index.html" class="inline-flex items-center gap-3 px-8 py-4 bg-white text-blue-900 rounded-2xl font-bold hover:bg-blue-50 transition relative">
+                Voltar ao Dashboard
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+            </a>
+        </div>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-500 py-12 md:py-20 px-8">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-4">
+                <div class="w-10 h-10 bg-white/5 rounded-2xl flex items-center justify-center text-white font-black">W</div>
+                <div class="text-center md:text-left">
+                    <h4 class="text-white font-bold text-sm">Oficina WordPress UFF</h4>
+                    <p class="text-[10px] uppercase tracking-widest font-bold">Plano de Ensino Extensionista</p>
+                </div>
+            </div>
+            <p class="text-[10px] text-center md:text-right leading-relaxed italic max-w-xs uppercase tracking-widest">
+                "Educação técnica como ferramenta de emancipação profissional."
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-toggle');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

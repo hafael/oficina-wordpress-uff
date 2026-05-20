@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Temas | Oficina WordPress UFF</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .prose h1 { @apply text-4xl font-extrabold text-blue-900 mb-8 text-center; }
+        .theme-card { @apply bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col; }
+        .theme-badge { @apply bg-blue-100 text-blue-700 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-4 inline-block; }
+    </style>
+</head>
+<body class="bg-slate-50 pt-24 pb-12">
+
+    <!-- Global Fixed Navigation -->
+    <nav class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-md border-b border-slate-200 z-[100] px-4 md:px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-7 h-7 md:w-8 md:h-8 bg-blue-900 rounded-lg group-hover:bg-blue-600 transition-colors"></div>
+                <span class="font-bold text-slate-900 tracking-tight text-sm md:text-base">Oficina WordPress <span class="text-blue-600">UFF</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Dashboard</a>
+                <a href="apostila_do_aluno_dia_1.html" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Apostila</a>
+                <a href="guia_docker.html" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Docker</a>
+                <a href="guia_temas.html" class="text-sm font-bold text-blue-600">Temas</a>
+            </div>
+
+            <button id="mobile-menu-toggle" class="md:hidden p-2 text-slate-600 hover:bg-slate-100 rounded-lg transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white border-b border-slate-200 shadow-xl p-6 space-y-4">
+            <a href="index.html" class="block text-sm font-bold text-slate-600">Dashboard</a>
+            <a href="apostila_do_aluno_dia_1.html" class="block text-sm font-bold text-slate-600">Apostila</a>
+            <a href="guia_docker.html" class="block text-sm font-bold text-slate-600">Docker</a>
+            <a href="guia_temas.html" class="block text-sm font-bold text-blue-600">Temas</a>
+        </div>
+    </nav>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-toggle');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+    <div class="max-w-6xl mx-auto px-4 md:px-6">
+        <header class="mb-12 md:mb-16">
+            <h1 class="text-3xl md:text-4xl font-black text-blue-900 text-center mb-4 leading-tight">Guia de Temas Sugeridos</h1>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto text-base md:text-lg">Selecionamos 3 temas gratuitos e profissionais que cobrem as principais necessidades da área de Biblioteconomia.</p>
+        </header>
+...
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Astra -->
+            <div class="theme-card">
+                <div class="h-3 bg-blue-600"></div>
+                <div class="p-8 flex-1">
+                    <span class="theme-badge">Institucional & Acadêmico</span>
+                    <h2 class="text-2xl font-bold text-gray-900 mb-4">Astra</h2>
+                    <p class="text-gray-600 mb-6 text-sm leading-relaxed">O Astra é um dos temas mais leves e populares do mundo. É a escolha ideal para quem quer velocidade e simplicidade.</p>
+                    <ul class="space-y-3 text-sm text-gray-500 mb-8">
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Ultra-veloz</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Fácil de customizar</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-gray-50 border-t border-gray-100">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase">Ideal para:</p>
+                    <p class="text-xs font-semibold text-gray-700">Bibliotecas Escolares, Blogs Acadêmicos</p>
+                </div>
+            </div>
+
+            <!-- OceanWP -->
+            <div class="theme-card">
+                <div class="h-3 bg-teal-600"></div>
+                <div class="p-8 flex-1">
+                    <span class="theme-badge">Repositórios & Acervos</span>
+                    <h2 class="text-2xl font-bold text-gray-900 mb-4">OceanWP</h2>
+                    <p class="text-gray-600 mb-6 text-sm leading-relaxed">Oferece um nível de customização visual muito alto. Possui ótimos recursos para exibição de imagens e galerias.</p>
+                    <ul class="space-y-3 text-sm text-gray-500 mb-8">
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Controle total de layout</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Excelente para fotos</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-gray-50 border-t border-gray-100">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase">Ideal para:</p>
+                    <p class="text-xs font-semibold text-gray-700">Manuscritos, Fotos Históricas, Acervos</p>
+                </div>
+            </div>
+
+            <!-- Hestia -->
+            <div class="theme-card">
+                <div class="h-3 bg-orange-600"></div>
+                <div class="p-8 flex-1">
+                    <span class="theme-badge">Pessoal & Eventos</span>
+                    <h2 class="text-2xl font-bold text-gray-900 mb-4">Hestia</h2>
+                    <p class="text-gray-600 mb-6 text-sm leading-relaxed">Design moderno de "página única". Visual elegante focado em apresentação pessoal e serviços.</p>
+                    <ul class="space-y-3 text-sm text-gray-500 mb-8">
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> One-Page moderno</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Layout Profissional</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-gray-50 border-t border-gray-100">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase">Ideal para:</p>
+                    <p class="text-xs font-semibold text-gray-700">Portfólio de Bibliotecário, CV Online</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-20 text-center text-gray-400 text-sm italic">
+            Clique nos nomes dos temas para ver mais detalhes no repositório oficial.
+        </footer>
+    </div>
+</body>
+</html>

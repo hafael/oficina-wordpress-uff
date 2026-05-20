@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostila Masterclass - Dia 1 | Oficina WordPress UFF</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Outfit', sans-serif; }
+        .glass-card { @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-xl; }
+        .step-pill { @apply px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-[10px] font-bold uppercase tracking-tighter mb-4 inline-block; }
+        .deep-dive { @apply bg-slate-900 text-slate-300 p-8 md:p-12 rounded-[2rem] md:rounded-[3rem] my-8 md:my-12 border border-slate-800 shadow-2xl; }
+        .pro-tip { @apply bg-amber-50 border-l-4 border-amber-400 p-6 my-8 rounded-r-xl flex flex-col md:flex-row gap-4 items-start; }
+        .glossary-term { @apply font-bold text-blue-900 border-b border-blue-200 cursor-help hover:bg-blue-50 transition; }
+        .ai-table-container { @apply overflow-x-auto my-8 rounded-2xl shadow-sm border border-slate-100; }
+        .ai-table { @apply w-full border-collapse min-w-[600px]; }
+        .ai-table th { @apply bg-slate-50 text-slate-500 text-left p-4 text-xs font-bold uppercase tracking-widest border-b; }
+        .ai-table td { @apply p-5 text-sm border-b border-slate-50 bg-white leading-relaxed; }
+    </style>
+</head>
+<body class="bg-[#F1F5F9] text-slate-900 selection:bg-blue-200 pt-16">
+
+    <!-- Global Fixed Navigation -->
+    <nav class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-md border-b border-slate-200 z-[100] px-4 md:px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-7 h-7 md:w-8 md:h-8 bg-blue-900 rounded-lg group-hover:bg-blue-600 transition-colors"></div>
+                <span class="font-bold text-slate-900 tracking-tight text-sm md:text-base">Oficina WordPress <span class="text-blue-600">UFF</span></span>
+            </a>
+            
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Dashboard</a>
+                <a href="apostila_do_aluno_dia_1.html" class="text-sm font-bold text-blue-600">Apostila</a>
+                <a href="guia_docker.html" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Docker</a>
+                <a href="guia_temas.html" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Temas</a>
+            </div>
+
+            <button id="mobile-menu-toggle" class="md:hidden p-2 text-slate-600 hover:bg-slate-100 rounded-lg transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white border-b border-slate-200 shadow-xl p-6 space-y-4">
+            <a href="index.html" class="block text-sm font-bold text-slate-600">Dashboard</a>
+            <a href="apostila_do_aluno_dia_1.html" class="block text-sm font-bold text-blue-600">Apostila</a>
+            <a href="guia_docker.html" class="block text-sm font-bold text-slate-600">Docker</a>
+            <a href="guia_temas.html" class="block text-sm font-bold text-slate-600">Temas</a>
+        </div>
+    </nav>
+
+    <!-- Progress Tracker -->
+    <div class="fixed top-14 md:top-16 left-0 w-full h-1 bg-slate-200 z-[100]">
+        <div class="h-full bg-blue-600 w-0 transition-all duration-300" id="progress-bar"></div>
+    </div>
+
+    <main class="max-w-5xl mx-auto py-12 md:py-24 px-4 md:px-8">
+        
+        <!-- Intro Header -->
+        <header class="mb-20 md:mb-32">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-7xl font-black text-slate-900 mb-6 md:mb-8 leading-tight tracking-tighter">
+                    O Bibliotecário como <span class="text-blue-600">Arquiteto Digital</span>.
+                </h1>
+                <p class="text-lg md:text-2xl text-slate-500 leading-relaxed font-light mb-8 md:mb-12 text-balance">
+                    Nesta apostila, vamos além de "clicar em botões". Vamos entender a filosofia por trás do WordPress e como ela se conecta à sua formação acadêmica.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <span class="px-4 py-2 bg-slate-900 text-white rounded-full text-xs md:text-sm font-bold shadow-xl shadow-slate-900/20">Leitura: 25 min</span>
+                    <span class="px-4 py-2 bg-white text-slate-600 border border-slate-200 rounded-full text-xs md:text-sm font-bold">Nível: Iniciante</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Seção 1: Fundamentos -->
+        <section class="mb-20 md:mb-32 scroll-mt-24" id="fundamentos">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16">
+                <div class="md:col-span-4 md:sticky md:top-32 h-fit">
+                    <span class="step-pill">Conceitos Base</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-4">A Filosofia do WordPress</h2>
+                    <p class="text-slate-500 text-sm leading-relaxed">Por que 43% da internet escolheu esta ferramenta? A resposta está na liberdade e na comunidade.</p>
+                </div>
+                <div class="md:col-span-8">
+                    <h3 class="text-xl font-bold mb-6">1.1. O que é um CMS (Aprofundado)</h3>
+                    <p class="text-base md:text-lg text-slate-600 mb-8 leading-relaxed">
+                        Um CMS não é apenas um editor de texto. Ele é uma <span class="glossary-term" title="Aplicação que intermedeia o banco de dados e o usuário">camada de abstração</span>. Ele separa o <strong>Conteúdo</strong>, a <strong>Apresentação</strong> e a <strong>Estrutura</strong>.
+                    </p>
+
+                    <div class="pro-tip">
+                        <div class="w-8 h-8 bg-amber-400 text-white rounded-lg flex items-center justify-center shrink-0">💡</div>
+                        <p class="text-amber-900 text-sm italic leading-relaxed">
+                            <strong>Analista da Informação:</strong> No WordPress, você é um curador. Você não precisa saber como o servidor "guarda" o bit; você precisa saber como organizar o metadado.
+                        </p>
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-6 mt-12">1.2. A Diferença Crucial: .org vs .com</h3>
+                    <div class="space-y-4 md:space-y-6">
+                        <div class="p-6 md:p-8 border border-slate-200 rounded-[2rem] hover:border-blue-300 transition-colors group">
+                            <h4 class="font-bold text-blue-900 mb-2 flex items-center gap-2">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full group-hover:scale-150 transition-transform"></span>
+                                WordPress.org (Software Livre)
+                            </h4>
+                            <p class="text-slate-500 text-sm">Controle total. Escolha de universidades e museus para repositórios como o <span class="glossary-term" title="Plugin de gestão de acervos">Tainacan</span>.</p>
+                        </div>
+                        <div class="p-6 md:p-8 border border-slate-200 rounded-[2rem] opacity-60">
+                            <h4 class="font-bold text-slate-900 mb-2">WordPress.com (Serviço)</h4>
+                            <p class="text-slate-500 text-sm">Plataforma comercial fechada. Menos flexível para projetos acadêmicos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 2: Arquitetura da Informação -->
+        <section class="mb-20 md:mb-32 scroll-mt-24" id="arquitetura">
+            <div class="deep-dive">
+                <div class="max-w-3xl mx-auto text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-black text-white mb-6 leading-tight">Arquitetura da Informação</h2>
+                    <p class="text-slate-400 text-base md:text-lg">Tudo se resume à natureza do documento.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                    <div class="bg-slate-800 p-6 md:p-8 rounded-[2rem] border border-slate-700">
+                        <h4 class="text-blue-400 font-bold uppercase tracking-widest text-[10px] mb-4 flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            Fluxo (Posts)
+                        </h4>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4">Dinâmico, efêmero, cronológico.</p>
+                        <div class="bg-slate-900/50 p-4 rounded-xl text-[10px] text-slate-500 italic uppercase tracking-widest font-bold">Ex: Notícias, Resenhas.</div>
+                    </div>
+                    <div class="bg-slate-800 p-6 md:p-8 rounded-[2rem] border border-slate-700">
+                        <h4 class="text-emerald-400 font-bold uppercase tracking-widest text-[10px] mb-4 flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 19a2 2 0 01-2-2V7a2 2 0 012-2h4l2 2h4a2 2 0 012 2v1M5 19h14a2 2 0 002-2v-5a2 2 0 00-2-2H9l-2-2H5a2 2 0 00-2 2v11a2 2 0 012 2z"></path></svg>
+                            Esqueleto (Páginas)
+                        </h4>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4">Fixo, estrutural, atemporal.</p>
+                        <div class="bg-slate-900/50 p-4 rounded-xl text-[10px] text-slate-500 italic uppercase tracking-widest font-bold">Ex: Sobre, Contato.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Mission -->
+        <section class="bg-blue-600 rounded-[3rem] md:rounded-[4rem] p-8 md:p-16 text-white text-center shadow-3xl shadow-blue-500/40 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
+            <h2 class="text-3xl md:text-4xl font-black mb-8 relative">Sua Missão Hoje</h2>
+            <div class="max-w-xl mx-auto space-y-4 text-left relative">
+                <label class="flex items-center gap-4 bg-white/10 p-4 rounded-2xl cursor-pointer">
+                    <input type="checkbox" class="w-5 h-5 rounded border-blue-300 text-blue-900">
+                    <span class="font-medium text-sm md:text-base">Site rodando em http://localhost:8080</span>
+                </label>
+                <label class="flex items-center gap-4 bg-white/10 p-4 rounded-2xl cursor-pointer">
+                    <input type="checkbox" class="w-5 h-5 rounded border-blue-300 text-blue-900">
+                    <span class="font-medium text-sm md:text-base">Links Permanentes em "Nome do Post"</span>
+                </label>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-500 py-12 md:py-20 px-8">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-4">
+                <div class="w-10 h-10 bg-white/5 rounded-2xl flex items-center justify-center text-white font-black">W</div>
+                <div class="text-center md:text-left">
+                    <h4 class="text-white font-bold text-sm">Oficina WordPress UFF</h4>
+                    <p class="text-[10px] uppercase tracking-widest">Biblioteconomia</p>
+                </div>
+            </div>
+            <p class="text-[10px] text-center md:text-right leading-relaxed italic max-w-xs uppercase tracking-widest">
+                "Organizar o conhecimento é a base para o progresso."
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-toggle');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        };
+    </script>
+
+</body>
+</html>
